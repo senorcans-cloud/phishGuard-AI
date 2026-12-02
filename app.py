@@ -17,7 +17,7 @@ st.write(
 )
 
 st.info(
-    "Use fictional emails only. Content is sent to Google Gemini."
+    "No seas Culo. Content is sent to Google Gemini."
 )
 
 email = st.text_area(
